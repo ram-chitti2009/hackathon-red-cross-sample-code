@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Disaster Response Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Page Header -->
+    <header>
+        <h1>🚨 Disaster Response Dashboard</h1>
+    </header>
+
+    <!-- Main Container -->
+    <div class="container">
+        
+        <!-- Statistics Section -->
+        <div class="stats">
+            <div class="card">
+                <h2>Total Incidents</h2>
+                <div class="number" id="totalIncidents">0</div>
+            </div>
+            
+            <div class="card">
+                <h2>Highest Severity</h2>
+                <div id="highestSeverity">None</div>
+            </div>
+        </div>
+
+        <!-- Add New Incident Form -->
+        <div class="card">
+            <h2>📝 Add New Incident</h2>
+            <form id="incidentForm">
+                <input type="text" id="location" placeholder="Location (e.g. Dallas, TX)" required>
+                <input type="text" id="disasterType" placeholder="Disaster Type (e.g. Tornado)" required>
+                <input type="number" id="severity" placeholder="Severity (1-5)" min="1" max="5" required>
+                <button type="submit">Add Incident</button>
+            </form>
+        </div>
+
+        <!-- Incidents List -->
+        <div class="card">
+            <h2>📋 All Incidents</h2>
+            <div id="incidentsList">
+                <p>No incidents reported yet.</p>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Link to JavaScript file -->
+    <script src="script.js"></script>
+</body>
+</html>
